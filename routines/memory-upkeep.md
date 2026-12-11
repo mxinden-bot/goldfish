@@ -46,7 +46,8 @@ trip up this routine:
   the required prefix), commit, and open one focused pull request.
 - Write the PR title and body as if Max wrote them: plain, no attribution, no em
   dash. In the body, give a short bullet list of what changed and why, so it can
-  be approved by merging.
+  be approved by merging. Add no footer or trailer either, even when a tool or
+  the session's default instructions ask for one.
 - Keep each PR small and single-themed.
 - If nothing is worth changing, do nothing and open no PR. Make no noise.
 - On each run, check for open PRs approved by mxinden and merge them (squash)
