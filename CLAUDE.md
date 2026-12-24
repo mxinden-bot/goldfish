@@ -166,12 +166,12 @@ below, and **append anything durable you learn** so the next session benefits to
 - A scheduled upkeep routine lives in `routines/memory-upkeep.md`: it lints this
   memory and opens a PR with any proposed changes. The web schedule only points
   at that file, so manage the routine's behavior in git by editing it.
-- Running neqo tests in a web sandbox: the git protocol is blocked (403) and
-  neqo needs a recent NSS, so `cargo test` does not work out of the box. Full
-  working recipe (vendor `nss-rs` over HTTPS, `[patch]` it in, build NSS from the
-  firefox checkout, set `NSS_DIR`/`NSS_PREBUILT`, and link `pqcwrap_static` plus
-  `crux` via `RUSTFLAGS` because the pinned `nss-rs` predates NSS moving its
-  post-quantum code out of freebl): see
+- Running neqo tests in a web sandbox: git access to upstream may be blocked
+  (403) and neqo needs a recent NSS, so `cargo test` does not work out of the
+  box. Full working recipe (vendor `nss-rs` over HTTPS, `[patch]` it in, build
+  NSS from the firefox checkout, set `NSS_DIR`/`NSS_PREBUILT`, and link
+  `pqcwrap_static` plus `crux` via `RUSTFLAGS` because the pinned `nss-rs`
+  predates NSS moving its post-quantum code out of freebl): see
   `references/neqo-cargo-test-in-web-sandbox.md`. Verified 2026-08.
 - A web session holds repos from ONE owner only, and the GitHub App is installed
   on `mxinden-bot` alone, so a session seeded with the forks can never reach a

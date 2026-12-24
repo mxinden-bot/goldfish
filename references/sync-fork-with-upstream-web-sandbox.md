@@ -7,6 +7,12 @@ neqo, quinn, and firefox.
 
 ## The proxy problem
 
+Try a plain `git fetch https://github.com/<owner>/<repo> main` first: by
+2026-09 the proxy served anonymous reads of public repos (see
+`references/github-pr-reviews-in-web-sandbox.md`). If it works, drop the
+`GIT_CONFIG_GLOBAL=/dev/null` prefix below; the rest of the recipe still
+applies. What follows is the 2026-07 behavior and its workaround.
+
 `origin` is rewritten through a local git proxy scoped to `mxinden-bot/*`
 (`insteadOf = https://github.com/` in the global gitconfig), so a genuine
 `upstream` remote added the normal way cannot reach `github.com/mozilla/...`
