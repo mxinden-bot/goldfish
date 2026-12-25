@@ -8,6 +8,11 @@ needs a recent NSS (`>=` the version in `nss-rs`'s `min_version.txt`, which was
 `3.121`). Debian's NSS is older than that and there is no system NSS, so
 pkg-config cannot satisfy it. This recipe works around both.
 
+Try plain git first: by 2026-09 the proxy served anonymous `git fetch` of public
+repos such as [mozilla/neqo](https://github.com/mozilla/neqo) (see
+`references/github-pr-reviews-in-web-sandbox.md`). If the clone works and cargo
+can fetch `nss-rs`, skip steps 1 to 3; they are the fallback for a 403.
+
 Toolchain already present: `cargo`, `clang`/`libclang-18`, `ninja`, `cc`,
 `python3`, `pip3`. Missing by default: `gyp`, `hg`, system NSS.
 
