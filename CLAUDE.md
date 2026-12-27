@@ -153,6 +153,8 @@ below, and **append anything durable you learn** so the next session benefits to
   stale metaphors or jargon, and never a rule at the cost of clumsiness). Apply
   this to prose written for or as him: commits, PRs, docs, this memory. The six
   rules verbatim: `references/orwell-writing-rules.md`.
+- Be as succinct as possible, in chat replies and in anything written as him
+  (bugs, PRs, docs). Cut every sentence that isn't needed.
 - Code comments: keep them very short and precise, and add few. Cut any comment
   that restates the code or duplicates an adjacent assertion message; if an
   assert message or the name already carries the information, do not repeat it in
@@ -210,8 +212,10 @@ below, and **append anything durable you learn** so the next session benefits to
   reviews, and clicks Save/Submit. He only uses `bugzilla.mozilla.org`. Always
   pre-set new bugs to ASSIGNED and assign them to Max
   (`bug_status=ASSIGNED&assigned_to=mail@max-inden.de`). For Necko (Core ::
-  Networking*) bugs, also add the `[necko-triaged]` whiteboard
-  (`status_whiteboard=[necko-triaged]`), matching related necko bugs such as the
+  Networking*) bugs, always add the `[necko-triaged]` whiteboard
+  (`status_whiteboard=[necko-triaged]`), even when the in-tree `bug-filing`
+  skill says not to copy triage markers. Keep bug descriptions as short as
+  possible: symptom, steps, cause, fix, a few lines each. Match related necko bugs such as the
   [meta] Happy Eyeballs v3 bug
   (https://bugzilla.mozilla.org/show_bug.cgi?id=1953459). Parameter reference
   and example: `references/bugzilla-prefill-url.md`.
