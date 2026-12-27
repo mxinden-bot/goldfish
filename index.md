@@ -13,6 +13,8 @@ add, move, or remove a file, update this index in the same commit.
 
 - `routines/memory-upkeep.md`: scheduled lint pass that opens a PR with proposed memory fixes.
 - `routines/chrome-net-watch.md`: weekly report, grouped by project, on Chrome and QUICHE networking changes relevant to Max's Firefox work.
+- `routines/sync-forks.md`: fast-forward every mxinden-bot fork's default branch to its upstream.
+- `routines/sync-forks.sh`: the script that routine runs.
 
 ## References
 
