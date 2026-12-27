@@ -207,6 +207,9 @@ below, and **append anything durable you learn** so the next session benefits to
   ```
   Without the `state_dir` line it dies with a `NoneType / str` TypeError.
   Verified 2026-11 (profiler-cli 0.15.0).
+- Firefox patch without a bug: always hand it over with a prefilled bug creation
+  link (next item), one per patch, without being asked. Never leave a bare
+  `Bug XXXXXXX`. Max had to remind a session of this in 2026-12.
 - Bugzilla bugs: when Max asks to draft one, do not return prose to paste. Build
   a ready-to-click `enter_bug.cgi` URL with the fields pre-filled so he opens it,
   reviews, and clicks Save/Submit. He only uses `bugzilla.mozilla.org`. Always
