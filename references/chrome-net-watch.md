@@ -55,7 +55,7 @@ git clone --shallow-since=<date> https://quiche.googlesource.com/quiche
 ## Baseline as of 2026-10 (re-check before relying on it)
 
 - Chrome's HEv3 (`HappyEyeballsV3`) and QUIC `AsyncDnsJob` are off by default,
-  the latter in a field trial. `bashi` (Takashi Toyoshima) owns most HEv3 CLs.
+  the latter in a field trial. `bashi` (Kenichi Ishibashi) owns most HEv3 CLs.
 - Chrome enabled recvmmsg (`QuicUseReadMultiple`) by default; UDP GRO stayed
   off because it batched worse than recvmmsg in Finch.
 - QUICHE: QUIC v2 (`quic_enable_version_rfcv2`) off everywhere and Chrome
