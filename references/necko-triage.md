@@ -116,5 +116,6 @@ claim a bug was updated.
     changeset.
   - searchfox: https://searchfox.org/mozilla-central/source/<path>
   - Bugzilla `regressed_by`, or run mozregression when it is unset.
-- `searchfox-cli` is **not on PATH** in web sessions; read the checkout directly
+- `searchfox-cli` is not on PATH in web sessions. Install it without asking
+  (CLAUDE.md, "Missing tooling"); until then, read the checkout directly
   (narrow `rg` by directory) or use searchfox.org.
