@@ -36,6 +36,10 @@ Workflows:
 - Git: one commit per pull request. Squash to a single clean commit before (or
   when) pushing, even after review back-and-forth. Use `git reset --soft <base>`
   then recommit, and `git push --force-with-lease`.
+- Firefox commit messages: when a Phabricator revision already exists, end
+  with `Differential Revision: https://phabricator.services.mozilla.com/D<id>`,
+  or `moz-phab submit` opens a new revision. Never tag `r?#necko-reviewers`
+  (`moz-phab` rejects it); name an individual reviewer.
 
 Style:
 - Writing follows Orwell's "Politics and the English Language" rules: cut dead
