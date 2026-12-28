@@ -52,6 +52,8 @@ guided or simplified form and you want the full standard entry form instead.
 
 - Always pre-set the bug to ASSIGNED and assign it to Max:
   `bug_status=ASSIGNED&assigned_to=mail@max-inden.de`.
+- For Necko (Core :: Networking*) bugs, also set
+  `status_whiteboard=[necko-triaged]`.
 
 ## Gotchas
 
@@ -68,4 +70,4 @@ guided or simplified form and you want the full standard entry form instead.
 
 ## Example
 
-    https://bugzilla.mozilla.org/enter_bug.cgi?product=Core&component=Networking%3A%20DNS&short_desc=DNS%20resolver%20times%20out%20on%20IPv6&comment=Steps:%0A1.%20Disable%20IPv4%0A2.%20Load%20a%20page%0AExpected%20resolves,%20actual%20times%20out.&bug_severity=normal&op_sys=Linux
+    https://bugzilla.mozilla.org/enter_bug.cgi?product=Core&component=Networking%3A%20DNS&short_desc=DNS%20resolver%20times%20out%20on%20IPv6&comment=Steps:%0A1.%20Disable%20IPv4%0A2.%20Load%20a%20page%0AExpected%20resolves,%20actual%20times%20out.&bug_severity=normal&op_sys=Linux&bug_status=ASSIGNED&assigned_to=mail%40max-inden.de&status_whiteboard=%5Bnecko-triaged%5D
