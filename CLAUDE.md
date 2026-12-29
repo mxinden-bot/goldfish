@@ -235,6 +235,9 @@ below, and **append anything durable you learn** so the next session benefits to
   its flag defaults (internal vs. Chromium). Recipe, topic filter and a dated
   baseline: `references/chrome-net-watch.md`. Verified 2026-10. A scheduled
   routine runs it weekly: `routines/chrome-net-watch.md`.
+- To sync forks with upstream, run `routines/sync-forks.sh [repo...]` (no
+  arguments: every `mxinden-bot` fork). It needs no checkout and never forces.
+  A scheduled routine runs it: `routines/sync-forks.md`.
 - Glean/telemetry probes: do not raise the data-review step with Max. Keep the
   required `data_reviews:` field in `metrics.yaml` (point it at the bug), but
   never write "needs a data review" into a bug description or flag it in chat.

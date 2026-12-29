@@ -5,6 +5,9 @@ How to fast-forward the `mxinden-bot` fork's `main` to match an upstream repo
 Claude Code web session, per CLAUDE.md hard rule 4. Verified 2026-07 syncing
 neqo, quinn, and firefox.
 
+Try `routines/sync-forks.sh <repo>` first: it does all of this without a
+checkout. The manual steps below are the fallback, and explain the traps.
+
 ## The proxy problem
 
 `origin` is rewritten through a local git proxy scoped to `mxinden-bot/*`
