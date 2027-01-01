@@ -88,8 +88,17 @@ inline, where `WebFetch` cannot see it. Ask for the review bodies verbatim and
 count them against the `Show resolved` markers before believing a reviewer said
 nothing. `WebFetch` on `/pull/<n>/files` returns no comment bodies either.
 
-Inline threads need `mcp__github__pull_request_read` with
-`method: "get_review_comments"`, which needs the repo attached.
+Inline threads need the API, so the repo must be attached:
+
+```sh
+gh api "repos/<owner>/<repo>/pulls/<n>/comments?per_page=100&page=1"
+gh api repos/<owner>/<repo>/pulls/<n>/ccr/review_threads
+```
+
+The first lists the inline comments, the second (a route the sandbox adds)
+their threads. Sessions as of 2027-01 have `gh` but may lack the `mcp__github__*`
+tools; where those exist, `mcp__github__pull_request_read` with
+`method: "get_review_comments"` does the same.
 
 ## Do not spawn a child session to fetch data
 
