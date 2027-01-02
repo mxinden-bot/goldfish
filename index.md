@@ -28,5 +28,5 @@ add, move, or remove a file, update this index in the same commit.
 - `references/run-firefox-in-web-sandbox.md`: run a prebuilt Firefox headless in a web session (proxy/MITM/offline/socket-process gotchas, Marionette driver, MOZ_LOG) to observe network-stack behavior.
 - `references/sync-fork-with-upstream-web-sandbox.md`: fast-forward a mxinden-bot fork's `main` to upstream in a web sandbox (proxy-blocked upstream remote, shallow-clone deepen loop).
 - `references/github-pr-reviews-in-web-sandbox.md`: read a PR's reviews from a web session when the PR's repo is out of session scope (what `add_repo`/`WebFetch` can and cannot reach, and why a child session is a dead end).
-- `references/firefox-agent-skills.md`: catalog of Firefox's in-tree `.agents/skills/` (bug filing, reviewer lookup, profiler analysis, spec-to-code mapping, and more), with cross-references to what overlaps in this repo.
+- `references/firefox-agent-skills.md`: catalog of Firefox's in-tree `.agents/skills/` (Necko patch review, commit messages, bug filing, reviewer lookup, profiler analysis, spec-to-code mapping, and more), with cross-references to what overlaps in this repo.
 - `references/chrome-net-watch.md`: track Chrome networking and QUICHE (Gerrit REST queries, QUICHE flag defaults, chromestatus) for updates mapped to Max's Firefox topics, plus a dated baseline.
