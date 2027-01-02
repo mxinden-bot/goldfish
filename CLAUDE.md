@@ -269,12 +269,12 @@ below, and **append anything durable you learn** so the next session benefits to
   `tracing-core` with default features). Check with a scratch crate that depends on
   the changed crates the way Firefox does, then read its fresh `Cargo.lock`.
 - Firefox ships an in-tree agent skills catalog (`.agents/skills/`, mirrored to
-  `.claude/skills/` so Claude Code auto-loads them in a firefox checkout
-  session): bug filing, reviewer lookup, profiler analysis, spec-to-code
-  mapping, jj-based patch cleanup, and more. Prefer these over goldfish's own
-  recipes when working inside an actual checkout. Full catalog and
-  cross-references to what overlaps in this repo:
-  `references/firefox-agent-skills.md`. Checked 2026-08.
+  `.claude/skills/` once any `./mach` command has run): Necko patch review,
+  commit messages, bug filing, reviewer lookup, profiler analysis, patch-stack
+  cleanup, and more. Read `necko-review` before any `netwerk/` work. Prefer
+  these over goldfish's own recipes when working inside an actual checkout.
+  Full catalog and cross-references to what overlaps in this repo:
+  `references/firefox-agent-skills.md`. Checked 2027-01.
 
 ## Lessons learned
 
